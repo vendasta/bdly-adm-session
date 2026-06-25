@@ -1,0 +1,6 @@
+services:
+  - name: bdly-adm-session
+    owner: about-me
+    language: javascript
+    nonServiceType: library
+    description: "Simple session middleware for Express"
